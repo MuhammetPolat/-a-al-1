@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Ultra Şaşalı Deneme</title>
+    <style>
+        /* Akan Neon Arka Plan Animasyonu */
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(45deg, #ff007f, #7f00ff, #00d4ff);
+            background-size: 400% 400%;
+            animation: gradientBG 10s ease infinite;
+            overflow: hidden;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* 3D Cam Kart (Glassmorphism) Tasarımı */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border-radius: 20px;
+            padding: 50px 80px;
+            text-align: center;
+            color: white;
+            box-shadow: 0 25px 45px rgba(0,0,0,0.2);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-right: 1px solid rgba(255, 255, 255, 0.1);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            /* 3D Dönüşüm Başlangıcı */
+            transform: perspective(1000px) rotateX(0deg) rotateY(0deg);
+            transition: transform 0.5s ease, box-shadow 0.5s ease;
+            cursor: pointer;
+        }
+
+        /* Fare Üzerine Geldiğinde 3D Havalanma ve Eğilme */
+        .glass-card:hover {
+            transform: perspective(1000px) rotateX(10deg) rotateY(-10deg) scale(1.05) translateY(-10px);
+            box-shadow: 0 35px 60px rgba(0,0,0,0.3);
+        }
+
+        .glass-card h1 {
+            font-size: 3.5em;
+            margin: 0;
+            letter-spacing: 2px;
+            text-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
+        }
+
+        .glass-card p {
+            font-size: 1.2em;
+            margin-top: 10px;
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="glass-card">
+        <h1>Polatify ✨</h1>
+        <p>Sürdürülebilirlik & İnovasyon</p>
+    </div>
+
+</body>
+</html>
